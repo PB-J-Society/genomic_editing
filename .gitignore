@@ -1,0 +1,9 @@
+# Ignore data files
+data/
+
+# Ignore Python cache
+*.pyc
+__pycache__/
+
+# Ignore Nextflow files
+*.log
